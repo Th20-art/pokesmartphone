@@ -1,8 +1,9 @@
 {
-  "version": "1.101.13",
-  "file": "pokeisland-smartphone-1.101.13-mc1.21.1.jar",
-  "sha256": "d0b814c32b371a5e271e672dda780af61182a37b794f9d98bb413db8b0142dea",
-  "notes": [
-    "MotisPack permet de choisir et mémoriser le dossier des nouveaux téléchargements. Téléchargements reste le choix par défaut."
-  ]
+    "version":  "1.101.23",
+    "file":  "pokeisland-smartphone-1.101.23-mc1.21.1.jar",
+    "sha256":  "fb239247a05ee1962d5f7b640fe98dd3930603add17fb185ea50391190c23209",
+    "notes":  [
+                  "GTS : bannières Dragon d\u0027Onyx et Runes, une case par événement en vente.",
+                  "MotisPack : tu choisis toi-même le dossier de téléchargement au premier téléchargement, le mod ne devine plus aucun chemin."
+              ]
 }

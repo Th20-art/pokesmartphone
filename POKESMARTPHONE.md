@@ -2,11 +2,11 @@
 
 [Retour aux mods](README.md)
 
-Dernière version : **1.101.13**  [**⬇ Télécharger**](https://github.com/Th20-art/pokesmartphone/raw/main/pokeisland-smartphone-1.101.13-mc1.21.1.jar)
+Dernière version : **1.101.23**  [**⬇ Télécharger**](https://github.com/Th20-art/pokesmartphone/raw/main/pokeisland-smartphone-1.101.23-mc1.21.1.jar)
 
 ## Installer ou mettre à jour
 
-1. Clique sur **Télécharger** ci-dessus : le fichier `pokeisland-smartphone-1.101.13-mc1.21.1.jar` s'enregistre.
+1. Clique sur **Télécharger** ci-dessus : le fichier `pokeisland-smartphone-1.101.23-mc1.21.1.jar` s'enregistre.
 2. Ferme le jeu.
 3. Dans ton dossier `mods`, supprime l'ancien fichier `pokeisland-smartphone-...` s'il y en a un, et glisse le nouveau à sa place.
 4. Relance le jeu.
@@ -14,8 +14,6 @@ Dernière version : **1.101.13**  [**⬇ Télécharger**](https://github.com/Th2
 Quand une nouvelle version sort, le téléphone te prévient dans le tchat et dans sa cloche de notifications : refais simplement ces étapes.
 
 ## Utiliser le téléphone
-
-Les créateurs de mods peuvent exposer un bouton d’activation en jeu via [l’API MotisPack](MOTISPACK-API.md).
 
 - **F** : ouvrir le téléphone
 - **V** : ouvrir le Sac
@@ -29,13 +27,16 @@ Tu peux les télécharger et y jouer librement, et partager le lien de cette pag
 
 # Mises à jour
 
+## 1.101.23 (20/12/2026)
+
+- GTS : bannières Dragon d'Onyx et Runes, une case par événement en vente.
+- MotisPack : tu choisis toi-même le dossier de téléchargement au premier téléchargement, le mod ne devine plus aucun chemin.
+
 ## 1.101.13 (25/11/2026)
 
 - MotisPack permet de choisir et mémoriser le dossier des nouveaux téléchargements. Téléchargements reste le choix par défaut.
 
 ## 1.101.12 (25/11/2026)
-
-- **Version retirée du téléchargement.**
 
 - Poké HUD : le catalogue peut ajouter un interrupteur pour l’équipe et des règles de visibilité liées au sprint ou au combat.
 
@@ -61,21 +62,23 @@ Tu peux les télécharger et y jouer librement, et partager le lien de cette pag
 
 ## 1.101.6 (25/11/2026)
 
-- Corrige le crash du client avec le lanceur officiel PokeIsland. La synchronisation automatique de la Bourse attend un protocole compatible.
+- Compatibilité avec le lanceur officiel PokeIsland quand la classe requise par la synchronisation automatique de la Bourse est absente.
 
 ## 1.101.5 (25/11/2026)
-
-- **Version retirée du téléchargement.** Elle peut faire planter le client du lanceur officiel lors de la connexion.
 
 - Le bouton principal active ou désactive les mods compatibles dans la session en cours. MotisPack ouvre aussi le menu /outils d’Outils PokeIsland lorsque sa commande cliente est disponible.
 
 ## 1.101.4 (25/11/2026)
 
-- L’onglet Installés affiche les projets du catalogue communautaire. Les fiches permettent d’activer ou de désactiver un mod installé au prochain lancement.
+- L’onglet Installés affiche les projets du catalogue communautaire. Les fiches permettent de contrôler l’activation des mods installés au prochain lancement.
 
 ## 1.101.3 (25/11/2026)
 
 - La galerie PokéSmartphone synchronise les captures depuis GitHub. Les fiches MotisPack affichent l’historique et permettent d’installer une version vérifiée à la fermeture du jeu, avec sauvegarde du JAR précédent.
+
+## 1.101.2 (25/11/2026)
+
+- La galerie PokéSmartphone dans Mod MotisPack accueille cinq captures, de la coque Mimiqui à la carte PokéWorld.
 
 ## 1.101.1 (25/11/2026)
 

@@ -1,269 +1,275 @@
 {
-  "mods": [
-    {
-      "id": "pokeisland_smartphone",
-      "nom": "PokéSmartphone",
-      "categorie": "Outils",
-      "quoi": "Un téléphone (touche F) : chaque appli lance une commande du serveur (PC, GTS, shop, île...), l'appli Trouver dit où apparaît chaque Pokémon, et le Sac range tes objets par poches (touche V).",
-      "version": "1.101.13",
-      "page": "https://github.com/Th20-art/pokesmartphone/blob/main/POKESMARTPHONE.md",
-      "telecharger": "https://github.com/Th20-art/pokesmartphone/raw/main/pokeisland-smartphone-1.101.13-mc1.21.1.jar",
-      "notes": "MotisPack permet de choisir et mémoriser le dossier des nouveaux téléchargements. Téléchargements reste le choix par défaut.",
-      "sha256": "d0b814c32b371a5e271e672dda780af61182a37b794f9d98bb413db8b0142dea",
-      "taille": 5978845,
-      "galerie": [
-        "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/mimiqui.png",
-        "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/compagnon.png",
-        "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/sac.png",
-        "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/gts.png",
-        "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/pokeworld.png"
-      ],
-      "versions_retirees": [
-        "1.101.5",
-        "1.101.12"
-      ],
-      "versions": [
-        {
-          "version": "1.101.11",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/5d12b8b93052e4131ba709cf87f90fa4c16325b2/pokeisland-smartphone-1.101.11-mc1.21.1.jar",
-          "sha256": "9c1b9bab52534388bcd8a99a9288d6ff684b5ae2a7df3b683c40fe49cce6b47f"
-        },
-        {
-          "version": "1.101.10",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/73e758cf86c24f08feb3fa8016e0cc619e067213/pokeisland-smartphone-1.101.10-mc1.21.1.jar",
-          "sha256": "93328e6fe8548cebbc4347194195bd4027344b1da6d52d3d34688d94f7d58603"
-        },
-        {
-          "version": "1.101.9",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/31c81a71ea289f86a88fe1ef8fefdb2bbf31bdc2/pokeisland-smartphone-1.101.9-mc1.21.1.jar",
-          "sha256": "05c6acab609b98f44ac698f7f410f8da273dc1c5ffbfafcff59531445f0506dc"
-        },
-        {
-          "version": "1.101.8",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/ada9abac9b7630af127b8186f2c656d19e0e6352/pokeisland-smartphone-1.101.8-mc1.21.1.jar",
-          "sha256": "fffe9ddc002bfea8985082b36ef06d321bfe12809299b11e8848c45964d775b0"
-        },
-        {
-          "version": "1.101.7",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/02f36ced2925851a7470f840277ad90c992a946e/pokeisland-smartphone-1.101.7-mc1.21.1.jar",
-          "sha256": "661fc88b2a38d17b8cab032fbd435d6e2f1ce369ac8682e3e993158685444dce"
-        },
-        {
-          "version": "1.101.6",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/9c0f610070a469ed171463ab18b85642aa087853/pokeisland-smartphone-1.101.6-mc1.21.1.jar",
-          "sha256": "7ec8bcc1efec5a640f736d18c89625c5874cf77bd48137ebe7345bcda369c666"
-        },
-        {
-          "version": "1.101.4",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/0db9d69bbbe54154eb411129893b22ab21262903/pokeisland-smartphone-1.101.4-mc1.21.1.jar",
-          "sha256": "c6762a534489452c87ef32ea73ae4b837e74f5148eebb35e9efbe26ffd93bf34"
-        },
-        {
-          "version": "1.101.3",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/75ad1e3740c71b5121a37cd4356088b565c59b33/pokeisland-smartphone-1.101.3-mc1.21.1.jar",
-          "sha256": "4c2d6ba523d18536af2b59dce682502c546b6ab76332e31dc1aa78dbbbcbecd0"
-        },
-        {
-          "version": "1.101.1",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/cb397b304265bb639eb4a96650f32d7dc80a934c/pokeisland-smartphone-1.101.1-mc1.21.1.jar",
-          "sha256": "52147998ee9f9e7a2209c39c790dd8e29edb47472672bd2bcfbcec11dec7b07d"
-        },
-        {
-          "version": "1.99.14",
-          "date": "2026-11-22",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/70a5477db95b51c6cf171af74811696e671982fb/pokeisland-smartphone-1.99.14-mc1.21.1.jar",
-          "sha256": "64cea41fc3e72318ec8ea52dd01d32f09c8afe191f354fab3749a6ce33e884eb"
-        },
-        {
-          "version": "1.99.12",
-          "date": "2026-11-22",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/221a3d5ec1cb260d5b4dfda3edecaadfa1a3fc19/pokeisland-smartphone-1.99.12-mc1.21.1.jar",
-          "sha256": "f058e8a098bbc3ca313e1ab325d12dfb18cd09cea74d16db5a1d5fd0de9be754"
-        },
-        {
-          "version": "1.99.11",
-          "date": "2026-11-18",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/53ea565e5cfa08ad10895fd708403b5f69470850/pokeisland-smartphone-1.99.11-mc1.21.1.jar",
-          "sha256": "eaa40324ab9be8a00be7d26326f97fba736e6b57a73b559954ebf206921bf57b"
-        },
-        {
-          "version": "1.99.10",
-          "date": "2026-11-18",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/191bcf38c99dc14602c03396315e60ab5bd7a5a6/pokeisland-smartphone-1.99.10-mc1.21.1.jar",
-          "sha256": "bbc096de02985414191e9d6e6d2b4f5a228773493599eaf5e88bd582a1db3f45"
-        },
-        {
-          "version": "1.99.9",
-          "date": "2026-11-18",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/2eb34887b3d22e5c6d494d99a115d8ddf86e3834/pokeisland-smartphone-1.99.9-mc1.21.1.jar",
-          "sha256": "c2059be742f8b46733c729a3b0a0437ef6aa021fdc4c516f11aec6b4deea0b86"
-        },
-        {
-          "version": "1.99.8",
-          "date": "2026-11-18",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/92fac2019bb2c60d55549dcb7d6589d55aa57065/pokeisland-smartphone-1.99.8-mc1.21.1.jar",
-          "sha256": "2d09ab810decb47ed8ea9060da2c9fc256520895dee2606b325f9c1bb31b050d"
-        },
-        {
-          "version": "1.99.7",
-          "date": "2026-11-18",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/b4c48bccfdc43cb3d2ea560a0b1e3b2326dcad40/pokeisland-smartphone-1.99.7-mc1.21.1.jar",
-          "sha256": "145002503297009e81566fcc1323392d274ffdbfb17de97e47e1119bcce04c63"
-        },
-        {
-          "version": "1.99.6",
-          "date": "2026-11-18",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/1c362d1dc320b7b13e480977d96542f9f143066a/pokeisland-smartphone-1.99.6-mc1.21.1.jar",
-          "sha256": "631b9ad2602c11edd53cb352492a05ab2270cb681d52b189fb9548c39269fa17"
-        },
-        {
-          "version": "1.99.5",
-          "date": "2026-11-15",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/f2eca393781ae9c67a1608a0f08f5b73b9459f6d/pokeisland-smartphone-1.99.5-mc1.21.1.jar",
-          "sha256": "57e50e58aeb55f843620ecf6c682cdf592e0d077a6d058bcbe63e6a1f946a8a2"
-        },
-        {
-          "version": "1.99.4",
-          "date": "2026-11-14",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/d48054da4c5f88aed312d6eb78401973fc83754b/pokeisland-smartphone-1.99.4-mc1.21.1.jar",
-          "sha256": "8c601a5c6a3fb759bff95e770ec6761c5847c968d3b25ae41dea188a144ced41"
-        },
-        {
-          "version": "1.99.3",
-          "date": "2026-11-14",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/e631d2306e3423d620a6fa5231cf6337bce467c0/pokeisland-smartphone-1.99.3-mc1.21.1.jar",
-          "sha256": "431fc59592adf76503c58b54cec21c26b5e085e15d18e798671ad88e4c8aa5c6"
-        }
-      ]
-    },
-    {
-      "id": "ath_arceus",
-      "nom": "Légende ATH",
-      "categorie": "Interface",
-      "quoi": "L'interface façon carnet d'explorateur : équipe, Pokédex, fiches, évolutions, PC, pâturage et carte de l'île (touche :).",
-      "version": "0.65.12",
-      "page": "https://github.com/Th20-art/pokesmartphone/blob/main/LEGENDE-ATH.md",
-      "telecharger": "https://github.com/Th20-art/pokesmartphone/raw/main/legende-ath-0.65.12.jar",
-      "notes": "MotisPack peut mettre Légende ATH en pause en jeu et restaurer la caméra, l’inventaire et l’affichage de l’équipe.",
-      "sha256": "1b9224304df150732c396ebeb87df9277fa0d80b889f33257c9a2fe08f8646bf",
-      "taille": 3380750,
-      "versions": [
-        {
-          "version": "0.65.11",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/0db9d69bbbe54154eb411129893b22ab21262903/legende-ath-0.65.11.jar",
-          "sha256": "7032b4ff24988785ab36d69bddf3435518fae339a404c60ace80f542def2e4f9"
-        },
-        {
-          "version": "0.65.10",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/cb397b304265bb639eb4a96650f32d7dc80a934c/legende-ath-0.65.10.jar",
-          "sha256": "cb716b29ad987684599b9efae94e5aea6238f32025731c65b7965030bf342226"
-        },
-        {
-          "version": "0.65.2",
-          "date": "2026-11-22",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/70a5477db95b51c6cf171af74811696e671982fb/legende-ath-0.65.2.jar",
-          "sha256": "83b92254144f5f08cb045dfe21f8c8c712a25e6065408c70faf3c6f29681f288"
-        },
-        {
-          "version": "0.65.1",
-          "date": "2026-11-22",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/601f4e83e6db0a034f25f7a6475241627b3ced3c/legende-ath-0.65.1.jar",
-          "sha256": "1a4f5cebf9abed658c24ad74a53e6755225291f36af12f1274b25d9a37248f83"
-        },
-        {
-          "version": "0.64.7",
-          "date": "2026-11-19",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/dc05419596e8c6fb3f0a471d67dd977dc5c26376/legende-ath-0.64.7.jar",
-          "sha256": "1b4f81d02c6ec8e23186806181b734fb77d5a899d7d7a671e1594848a3591906"
-        },
-        {
-          "version": "0.64.1",
-          "date": "2026-11-18",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/f76dce4a4283de8651d93afbdbbcd24f69d027bf/legende-ath-0.64.1.jar",
-          "sha256": "532b3618950135d40b5a9b708f8899f10ffc5ddd98a17fe2f91a2e962da6f390"
-        },
-        {
-          "version": "0.58.6",
-          "date": "2026-11-18",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/c50529539ca9c79e20286ab6eed9e251458bbf21/legende-ath-0.58.6.jar",
-          "sha256": "e31e4656f7fbe15137c6caf3a3f9cd0fa3df0bd31059c85eaaa5dfad358558b9"
-        }
-      ]
-    },
-    {
-      "id": "tchat_commerce",
-      "nom": "Tchat Commerce",
-      "categorie": "Tchat",
-      "quoi": "Le tchat en sections à déplier : Général, Commerce (offres de vente), Groupes et Modération, avec les têtes des joueurs et les prix de la GTS.",
-      "version": "1.30.2",
-      "page": "https://github.com/Th20-art/pokesmartphone/blob/main/TCHAT-COMMERCE.md",
-      "telecharger": "https://github.com/Th20-art/pokesmartphone/raw/main/tchat-commerce-1.30.2.jar",
-      "notes": "MotisPack permet d’arrêter en jeu le traitement des messages, les annonces et l’interface de Tchat Commerce.",
-      "sha256": "0dcf15e4226f948fbc55a5b2564e9cc6f59b91567be8a3b4f64075de22887a07",
-      "taille": 165889,
-      "versions": [
-        {
-          "version": "1.30.1",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/0db9d69bbbe54154eb411129893b22ab21262903/tchat-commerce-1.30.1.jar",
-          "sha256": "64a6810dc2966addb0136031b96c637630152e186f76fc2f68896a8283dad81c"
-        },
-        {
-          "version": "1.30.0",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/cb397b304265bb639eb4a96650f32d7dc80a934c/tchat-commerce-1.30.0.jar",
-          "sha256": "61db47fef7a9e7253c119215f6d915325b6c29dfc87f6e81edb11aa2b98c414a"
-        },
-        {
-          "version": "1.28.1",
-          "date": "2026-11-22",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/70a5477db95b51c6cf171af74811696e671982fb/tchat-commerce-1.28.1.jar",
-          "sha256": "988367c49407430c504e08e37f2c59c859b96d974db98b95b460ac49da098336"
-        }
-      ]
-    },
-    {
-      "id": "cobblemon_mini_jeux",
-      "nom": "Mini-jeux des joueurs",
-      "categorie": "Mini-jeux",
-      "quoi": "Parcours, jumps, vols, classements et arènes fantômes à créer et chronométrer sur les îles des joueurs (touche M).",
-      "version": "0.10.4",
-      "page": "https://github.com/Th20-art/pokesmartphone/blob/main/MINI-JEUX.md",
-      "telecharger": "https://github.com/Th20-art/pokesmartphone/raw/main/mini-jeux-0.10.4.jar",
-      "notes": "Mini-jeux s’arrête et reprend sans relancer Minecraft. Désactiver ferme les activités locales en cours.",
-      "sha256": "f27c8128a8ac15f100053b2231e97f3fda85eb5d68a041d1f785723f6018d6d0",
-      "taille": 189690,
-      "versions": [
-        {
-          "version": "0.10.3",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/0db9d69bbbe54154eb411129893b22ab21262903/mini-jeux-0.10.3.jar",
-          "sha256": "c9f837826515921120c0ebf004b9748ff0df2252f2283b6a04fa0a26f39269e6"
-        },
-        {
-          "version": "0.10.2",
-          "date": "2026-11-25",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/cb397b304265bb639eb4a96650f32d7dc80a934c/mini-jeux-0.10.2.jar",
-          "sha256": "fac097ff837e686491154d055fa6a6a6eff8ef4ad64ffe851199112908d11672"
-        },
-        {
-          "version": "0.3.6",
-          "date": "2026-11-22",
-          "telecharger": "https://raw.githubusercontent.com/Th20-art/pokesmartphone/70a5477db95b51c6cf171af74811696e671982fb/mini-jeux-0.3.6.jar",
-          "sha256": "f58e3610f94953dac8c2903d2940e22217768ccede45af7e7c7ff9093dd316ae"
-        }
-      ]
-    }
-  ]
+    "mods":  [
+                 {
+                     "id":  "pokeisland_smartphone",
+                     "nom":  "PokéSmartphone",
+                     "categorie":  "Outils",
+                     "quoi":  "Un téléphone (touche F) : chaque appli lance une commande du serveur (PC, GTS, shop, île...), l\u0027appli Trouver dit où apparaît chaque Pokémon, et le Sac range tes objets par poches (touche V).",
+                     "version":  "1.101.23",
+                     "page":  "https://github.com/Th20-art/pokesmartphone/blob/main/POKESMARTPHONE.md",
+                     "telecharger":  "https://github.com/Th20-art/pokesmartphone/raw/main/pokeisland-smartphone-1.101.23-mc1.21.1.jar",
+                     "notes":  "GTS : bannières Dragon d\u0027Onyx et Runes, une case par événement en vente. MotisPack : tu choisis toi-même le dossier de téléchargement au premier téléchargement, le mod ne devine plus aucun chemin.",
+                     "sha256":  "fb239247a05ee1962d5f7b640fe98dd3930603add17fb185ea50391190c23209",
+                     "taille":  5972400,
+                     "galerie":  [
+                                     "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/mimiqui.png",
+                                     "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/compagnon.png",
+                                     "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/sac.png",
+                                     "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/gts.png",
+                                     "https://raw.githubusercontent.com/Th20-art/pokesmartphone/main/galerie/pokesmartphone/pokeworld.png"
+                                 ],
+                     "versions_retirees":  [
+                                               "1.101.5",
+                                               "1.101.12"
+                                           ],
+                     "versions":  [
+                                      {
+                                          "version":  "1.101.13",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/7eeb584234c87b95ae2f25e58c1ac5b6d3d550e8/pokeisland-smartphone-1.101.13-mc1.21.1.jar",
+                                          "sha256":  "d0b814c32b371a5e271e672dda780af61182a37b794f9d98bb413db8b0142dea"
+                                      },
+                                      {
+                                          "version":  "1.101.11",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/5d12b8b93052e4131ba709cf87f90fa4c16325b2/pokeisland-smartphone-1.101.11-mc1.21.1.jar",
+                                          "sha256":  "9c1b9bab52534388bcd8a99a9288d6ff684b5ae2a7df3b683c40fe49cce6b47f"
+                                      },
+                                      {
+                                          "version":  "1.101.10",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/73e758cf86c24f08feb3fa8016e0cc619e067213/pokeisland-smartphone-1.101.10-mc1.21.1.jar",
+                                          "sha256":  "93328e6fe8548cebbc4347194195bd4027344b1da6d52d3d34688d94f7d58603"
+                                      },
+                                      {
+                                          "version":  "1.101.9",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/31c81a71ea289f86a88fe1ef8fefdb2bbf31bdc2/pokeisland-smartphone-1.101.9-mc1.21.1.jar",
+                                          "sha256":  "05c6acab609b98f44ac698f7f410f8da273dc1c5ffbfafcff59531445f0506dc"
+                                      },
+                                      {
+                                          "version":  "1.101.8",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/ada9abac9b7630af127b8186f2c656d19e0e6352/pokeisland-smartphone-1.101.8-mc1.21.1.jar",
+                                          "sha256":  "fffe9ddc002bfea8985082b36ef06d321bfe12809299b11e8848c45964d775b0"
+                                      },
+                                      {
+                                          "version":  "1.101.7",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/02f36ced2925851a7470f840277ad90c992a946e/pokeisland-smartphone-1.101.7-mc1.21.1.jar",
+                                          "sha256":  "661fc88b2a38d17b8cab032fbd435d6e2f1ce369ac8682e3e993158685444dce"
+                                      },
+                                      {
+                                          "version":  "1.101.6",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/9c0f610070a469ed171463ab18b85642aa087853/pokeisland-smartphone-1.101.6-mc1.21.1.jar",
+                                          "sha256":  "7ec8bcc1efec5a640f736d18c89625c5874cf77bd48137ebe7345bcda369c666"
+                                      },
+                                      {
+                                          "version":  "1.101.4",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/0db9d69bbbe54154eb411129893b22ab21262903/pokeisland-smartphone-1.101.4-mc1.21.1.jar",
+                                          "sha256":  "c6762a534489452c87ef32ea73ae4b837e74f5148eebb35e9efbe26ffd93bf34"
+                                      },
+                                      {
+                                          "version":  "1.101.3",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/75ad1e3740c71b5121a37cd4356088b565c59b33/pokeisland-smartphone-1.101.3-mc1.21.1.jar",
+                                          "sha256":  "4c2d6ba523d18536af2b59dce682502c546b6ab76332e31dc1aa78dbbbcbecd0"
+                                      },
+                                      {
+                                          "version":  "1.101.1",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/cb397b304265bb639eb4a96650f32d7dc80a934c/pokeisland-smartphone-1.101.1-mc1.21.1.jar",
+                                          "sha256":  "52147998ee9f9e7a2209c39c790dd8e29edb47472672bd2bcfbcec11dec7b07d"
+                                      },
+                                      {
+                                          "version":  "1.99.14",
+                                          "date":  "2026-11-22",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/70a5477db95b51c6cf171af74811696e671982fb/pokeisland-smartphone-1.99.14-mc1.21.1.jar",
+                                          "sha256":  "64cea41fc3e72318ec8ea52dd01d32f09c8afe191f354fab3749a6ce33e884eb"
+                                      },
+                                      {
+                                          "version":  "1.99.12",
+                                          "date":  "2026-11-22",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/221a3d5ec1cb260d5b4dfda3edecaadfa1a3fc19/pokeisland-smartphone-1.99.12-mc1.21.1.jar",
+                                          "sha256":  "f058e8a098bbc3ca313e1ab325d12dfb18cd09cea74d16db5a1d5fd0de9be754"
+                                      },
+                                      {
+                                          "version":  "1.99.11",
+                                          "date":  "2026-11-18",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/53ea565e5cfa08ad10895fd708403b5f69470850/pokeisland-smartphone-1.99.11-mc1.21.1.jar",
+                                          "sha256":  "eaa40324ab9be8a00be7d26326f97fba736e6b57a73b559954ebf206921bf57b"
+                                      },
+                                      {
+                                          "version":  "1.99.10",
+                                          "date":  "2026-11-18",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/191bcf38c99dc14602c03396315e60ab5bd7a5a6/pokeisland-smartphone-1.99.10-mc1.21.1.jar",
+                                          "sha256":  "bbc096de02985414191e9d6e6d2b4f5a228773493599eaf5e88bd582a1db3f45"
+                                      },
+                                      {
+                                          "version":  "1.99.9",
+                                          "date":  "2026-11-18",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/2eb34887b3d22e5c6d494d99a115d8ddf86e3834/pokeisland-smartphone-1.99.9-mc1.21.1.jar",
+                                          "sha256":  "c2059be742f8b46733c729a3b0a0437ef6aa021fdc4c516f11aec6b4deea0b86"
+                                      },
+                                      {
+                                          "version":  "1.99.8",
+                                          "date":  "2026-11-18",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/92fac2019bb2c60d55549dcb7d6589d55aa57065/pokeisland-smartphone-1.99.8-mc1.21.1.jar",
+                                          "sha256":  "2d09ab810decb47ed8ea9060da2c9fc256520895dee2606b325f9c1bb31b050d"
+                                      },
+                                      {
+                                          "version":  "1.99.7",
+                                          "date":  "2026-11-18",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/b4c48bccfdc43cb3d2ea560a0b1e3b2326dcad40/pokeisland-smartphone-1.99.7-mc1.21.1.jar",
+                                          "sha256":  "145002503297009e81566fcc1323392d274ffdbfb17de97e47e1119bcce04c63"
+                                      },
+                                      {
+                                          "version":  "1.99.6",
+                                          "date":  "2026-11-18",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/1c362d1dc320b7b13e480977d96542f9f143066a/pokeisland-smartphone-1.99.6-mc1.21.1.jar",
+                                          "sha256":  "631b9ad2602c11edd53cb352492a05ab2270cb681d52b189fb9548c39269fa17"
+                                      },
+                                      {
+                                          "version":  "1.99.5",
+                                          "date":  "2026-11-15",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/f2eca393781ae9c67a1608a0f08f5b73b9459f6d/pokeisland-smartphone-1.99.5-mc1.21.1.jar",
+                                          "sha256":  "57e50e58aeb55f843620ecf6c682cdf592e0d077a6d058bcbe63e6a1f946a8a2"
+                                      },
+                                      {
+                                          "version":  "1.99.4",
+                                          "date":  "2026-11-14",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/d48054da4c5f88aed312d6eb78401973fc83754b/pokeisland-smartphone-1.99.4-mc1.21.1.jar",
+                                          "sha256":  "8c601a5c6a3fb759bff95e770ec6761c5847c968d3b25ae41dea188a144ced41"
+                                      },
+                                      {
+                                          "version":  "1.99.3",
+                                          "date":  "2026-11-14",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/e631d2306e3423d620a6fa5231cf6337bce467c0/pokeisland-smartphone-1.99.3-mc1.21.1.jar",
+                                          "sha256":  "431fc59592adf76503c58b54cec21c26b5e085e15d18e798671ad88e4c8aa5c6"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "ath_arceus",
+                     "nom":  "Légende ATH",
+                     "categorie":  "Interface",
+                     "quoi":  "L\u0027interface façon carnet d\u0027explorateur : équipe, Pokédex, fiches, évolutions, PC, pâturage et carte de l\u0027île (touche :).",
+                     "version":  "0.65.12",
+                     "page":  "https://github.com/Th20-art/pokesmartphone/blob/main/LEGENDE-ATH.md",
+                     "telecharger":  "https://github.com/Th20-art/pokesmartphone/raw/main/legende-ath-0.65.12.jar",
+                     "notes":  "MotisPack peut mettre Légende ATH en pause en jeu et restaurer la caméra, l’inventaire et l’affichage de l’équipe.",
+                     "sha256":  "1b9224304df150732c396ebeb87df9277fa0d80b889f33257c9a2fe08f8646bf",
+                     "taille":  3380750,
+                     "versions":  [
+                                      {
+                                          "version":  "0.65.11",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/0db9d69bbbe54154eb411129893b22ab21262903/legende-ath-0.65.11.jar",
+                                          "sha256":  "7032b4ff24988785ab36d69bddf3435518fae339a404c60ace80f542def2e4f9"
+                                      },
+                                      {
+                                          "version":  "0.65.10",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/cb397b304265bb639eb4a96650f32d7dc80a934c/legende-ath-0.65.10.jar",
+                                          "sha256":  "cb716b29ad987684599b9efae94e5aea6238f32025731c65b7965030bf342226"
+                                      },
+                                      {
+                                          "version":  "0.65.2",
+                                          "date":  "2026-11-22",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/70a5477db95b51c6cf171af74811696e671982fb/legende-ath-0.65.2.jar",
+                                          "sha256":  "83b92254144f5f08cb045dfe21f8c8c712a25e6065408c70faf3c6f29681f288"
+                                      },
+                                      {
+                                          "version":  "0.65.1",
+                                          "date":  "2026-11-22",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/601f4e83e6db0a034f25f7a6475241627b3ced3c/legende-ath-0.65.1.jar",
+                                          "sha256":  "1a4f5cebf9abed658c24ad74a53e6755225291f36af12f1274b25d9a37248f83"
+                                      },
+                                      {
+                                          "version":  "0.64.7",
+                                          "date":  "2026-11-19",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/dc05419596e8c6fb3f0a471d67dd977dc5c26376/legende-ath-0.64.7.jar",
+                                          "sha256":  "1b4f81d02c6ec8e23186806181b734fb77d5a899d7d7a671e1594848a3591906"
+                                      },
+                                      {
+                                          "version":  "0.64.1",
+                                          "date":  "2026-11-18",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/f76dce4a4283de8651d93afbdbbcd24f69d027bf/legende-ath-0.64.1.jar",
+                                          "sha256":  "532b3618950135d40b5a9b708f8899f10ffc5ddd98a17fe2f91a2e962da6f390"
+                                      },
+                                      {
+                                          "version":  "0.58.6",
+                                          "date":  "2026-11-18",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/c50529539ca9c79e20286ab6eed9e251458bbf21/legende-ath-0.58.6.jar",
+                                          "sha256":  "e31e4656f7fbe15137c6caf3a3f9cd0fa3df0bd31059c85eaaa5dfad358558b9"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "tchat_commerce",
+                     "nom":  "Tchat Commerce",
+                     "categorie":  "Tchat",
+                     "quoi":  "Le tchat en sections à déplier : Général, Commerce (offres de vente), Groupes et Modération, avec les têtes des joueurs et les prix de la GTS.",
+                     "version":  "1.30.2",
+                     "page":  "https://github.com/Th20-art/pokesmartphone/blob/main/TCHAT-COMMERCE.md",
+                     "telecharger":  "https://github.com/Th20-art/pokesmartphone/raw/main/tchat-commerce-1.30.2.jar",
+                     "notes":  "MotisPack permet d’arrêter en jeu le traitement des messages, les annonces et l’interface de Tchat Commerce.",
+                     "sha256":  "0dcf15e4226f948fbc55a5b2564e9cc6f59b91567be8a3b4f64075de22887a07",
+                     "taille":  165889,
+                     "versions":  [
+                                      {
+                                          "version":  "1.30.1",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/0db9d69bbbe54154eb411129893b22ab21262903/tchat-commerce-1.30.1.jar",
+                                          "sha256":  "64a6810dc2966addb0136031b96c637630152e186f76fc2f68896a8283dad81c"
+                                      },
+                                      {
+                                          "version":  "1.30.0",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/cb397b304265bb639eb4a96650f32d7dc80a934c/tchat-commerce-1.30.0.jar",
+                                          "sha256":  "61db47fef7a9e7253c119215f6d915325b6c29dfc87f6e81edb11aa2b98c414a"
+                                      },
+                                      {
+                                          "version":  "1.28.1",
+                                          "date":  "2026-11-22",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/70a5477db95b51c6cf171af74811696e671982fb/tchat-commerce-1.28.1.jar",
+                                          "sha256":  "988367c49407430c504e08e37f2c59c859b96d974db98b95b460ac49da098336"
+                                      }
+                                  ]
+                 },
+                 {
+                     "id":  "cobblemon_mini_jeux",
+                     "nom":  "Mini-jeux des joueurs",
+                     "categorie":  "Mini-jeux",
+                     "quoi":  "Parcours, jumps, vols, classements et arènes fantômes à créer et chronométrer sur les îles des joueurs (touche M).",
+                     "version":  "0.10.4",
+                     "page":  "https://github.com/Th20-art/pokesmartphone/blob/main/MINI-JEUX.md",
+                     "telecharger":  "https://github.com/Th20-art/pokesmartphone/raw/main/mini-jeux-0.10.4.jar",
+                     "notes":  "Mini-jeux s’arrête et reprend sans relancer Minecraft. Désactiver ferme les activités locales en cours.",
+                     "sha256":  "f27c8128a8ac15f100053b2231e97f3fda85eb5d68a041d1f785723f6018d6d0",
+                     "taille":  189690,
+                     "versions":  [
+                                      {
+                                          "version":  "0.10.3",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/0db9d69bbbe54154eb411129893b22ab21262903/mini-jeux-0.10.3.jar",
+                                          "sha256":  "c9f837826515921120c0ebf004b9748ff0df2252f2283b6a04fa0a26f39269e6"
+                                      },
+                                      {
+                                          "version":  "0.10.2",
+                                          "date":  "2026-11-25",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/cb397b304265bb639eb4a96650f32d7dc80a934c/mini-jeux-0.10.2.jar",
+                                          "sha256":  "fac097ff837e686491154d055fa6a6a6eff8ef4ad64ffe851199112908d11672"
+                                      },
+                                      {
+                                          "version":  "0.3.6",
+                                          "date":  "2026-11-22",
+                                          "telecharger":  "https://raw.githubusercontent.com/Th20-art/pokesmartphone/70a5477db95b51c6cf171af74811696e671982fb/mini-jeux-0.3.6.jar",
+                                          "sha256":  "f58e3610f94953dac8c2903d2940e22217768ccede45af7e7c7ff9093dd316ae"
+                                      }
+                                  ]
+                 }
+             ]
 }
